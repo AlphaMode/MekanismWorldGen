@@ -1,0 +1,12 @@
+// 1.21.1	2025-08-02T02:54:18.586310569	MekanismWorldGen/Block Loot Tables
+84ba7c7e6de1ecd0213dc335db797db06296f5c2 data/mekanism/loot_table/blocks/block_salt.json
+3125bc1e2138591723e47b82dafbfb4983758b3f data/mekanism/loot_table/blocks/osmium_ore.json
+074ab3b68bf68d9c3369bfb61e8b05ad5bd6ce14 data/mekanism/loot_table/blocks/uranium_ore.json
+d0e75f72cbf724e2040f048269e97c2f246e021f data/mekanism/loot_table/blocks/fluorite_ore.json
+b5e3738a5722e04464e61e730e1e659555624228 data/mekanism/loot_table/blocks/deepslate_lead_ore.json
+d1d8fc2ab74d40bdd300f0f2b83a0ff7b39d3ee3 data/mekanism/loot_table/blocks/deepslate_fluorite_ore.json
+8f66d11f04ef48c91c32bec1bc1fbfe5a683e43c data/mekanism/loot_table/blocks/deepslate_osmium_ore.json
+207e3b8eda06b95f03abe9d2cbb25413b9145d72 data/mekanism/loot_table/blocks/tin_ore.json
+7ca3a345797d07494fe138553420627366ab9bd8 data/mekanism/loot_table/blocks/deepslate_tin_ore.json
+737ef4cf1e91772435b8adfb70defca7dc4bb8b7 data/mekanism/loot_table/blocks/lead_ore.json
+5ae40900a511dac8588208e5e64e3047643f4e3f data/mekanism/loot_table/blocks/deepslate_uranium_ore.json

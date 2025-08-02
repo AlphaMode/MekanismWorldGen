@@ -1,0 +1,16 @@
+// 1.21.1	2025-08-02T02:54:18.584253523	MekanismWorldGen/Tags for minecraft:block
+e237ddba280372f2f503772c621376b84315b741 data/c/tags/block/ores.json
+05fc5476f7af539614f32cbd36f26d4ae5971e7a data/minecraft/tags/block/mineable/pickaxe.json
+bdef9393495153de01627733023e68ba7926b8ca data/c/tags/block/ores_in_ground/deepslate.json
+275ec210b511ceec59e86292c18ac36bbdb5b012 data/c/tags/block/ores/osmium.json
+b79a9a1e0ddcf1344df98002024bc070480b51d7 data/minecraft/tags/block/mineable/shovel.json
+08b30483919003ffe3cfecd1a5308ef4267ba289 data/minecraft/tags/block/needs_stone_tool.json
+0738925d6a951a7c9f89c67e1399b564d59a8915 data/c/tags/block/ores/tin.json
+126bb288e656325f718c704f6e9d414c37adbc2a data/minecraft/tags/block/snaps_goat_horn.json
+2c28a9632e9fa332edbee490f2af9c692116e762 data/c/tags/block/ore_rates/dense.json
+71e00f3a8275cb4686baa73f9769b8d3edd3c9ab data/c/tags/block/ores_in_ground/stone.json
+c593dc33f11630da8d51dcc5c92a72b369fd696d data/c/tags/block/ores/lead.json
+08e34b68e9bf00dd897e558c3d9c6fae627e3df9 data/c/tags/block/ore_rates/singular.json
+11a363710a40efe66f1ba22a60e96f319fc031f2 data/c/tags/block/ores/uranium.json
+126bb288e656325f718c704f6e9d414c37adbc2a data/minecraft/tags/block/overworld_carver_replaceables.json
+2c28a9632e9fa332edbee490f2af9c692116e762 data/c/tags/block/ores/fluorite.json

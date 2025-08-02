@@ -1,0 +1,3 @@
+accessWidener v2 named
+accessible field net/minecraft/data/registries/RegistriesDatapackGenerator output Lnet/minecraft/data/PackOutput;
+accessible field net/minecraft/data/registries/RegistriesDatapackGenerator registries Ljava/util/concurrent/CompletableFuture;

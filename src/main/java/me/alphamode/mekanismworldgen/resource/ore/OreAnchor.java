@@ -1,0 +1,18 @@
+package me.alphamode.mekanismworldgen.resource.ore;
+
+import me.alphamode.mekanismworldgen.world.height.AnchorType;
+
+public record OreAnchor(AnchorType type, int value) {
+
+    public static OreAnchor absolute(int value) {
+        return new OreAnchor(AnchorType.ABSOLUTE, value);
+    }
+
+    public static OreAnchor aboveBottom(int value) {
+        return new OreAnchor(AnchorType.ABOVE_BOTTOM, value);
+    }
+
+    public static OreAnchor belowTop(int value) {
+        return new OreAnchor(AnchorType.BELOW_TOP, value);
+    }
+}

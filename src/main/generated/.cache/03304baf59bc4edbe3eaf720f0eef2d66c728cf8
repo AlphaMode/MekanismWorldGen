@@ -1,0 +1,11 @@
+// 1.21.1	2025-08-02T02:54:18.58660909	MekanismWorldGen/Tags for minecraft:item
+275ec210b511ceec59e86292c18ac36bbdb5b012 data/c/tags/item/ores/osmium.json
+11a363710a40efe66f1ba22a60e96f319fc031f2 data/c/tags/item/ores/uranium.json
+0738925d6a951a7c9f89c67e1399b564d59a8915 data/c/tags/item/ores/tin.json
+bdef9393495153de01627733023e68ba7926b8ca data/c/tags/item/ores_in_ground/deepslate.json
+2c28a9632e9fa332edbee490f2af9c692116e762 data/c/tags/item/ores/fluorite.json
+c593dc33f11630da8d51dcc5c92a72b369fd696d data/c/tags/item/ores/lead.json
+08e34b68e9bf00dd897e558c3d9c6fae627e3df9 data/c/tags/item/ore_rates/singular.json
+2c28a9632e9fa332edbee490f2af9c692116e762 data/c/tags/item/ore_rates/dense.json
+e237ddba280372f2f503772c621376b84315b741 data/c/tags/item/ores.json
+71e00f3a8275cb4686baa73f9769b8d3edd3c9ab data/c/tags/item/ores_in_ground/stone.json
