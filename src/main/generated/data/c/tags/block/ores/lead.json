@@ -1,6 +1,8 @@
 {
   "values": [
     "mekanism:lead_ore",
+    "mekanism:deepslate_lead_ore",
+    "mekanism:lead_ore",
     "mekanism:deepslate_lead_ore"
   ]
 }
